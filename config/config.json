@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "trainig-spfx-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/trainigSpfx/TrainigSpfxWebPart.js",
+          "manifest": "./src/webparts/trainigSpfx/TrainigSpfxWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TrainigSpfxWebPartStrings": "lib/webparts/trainigSpfx/loc/{locale}.js"
+  }
+}
